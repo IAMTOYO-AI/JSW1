@@ -1,0 +1,6 @@
+{
+  "name": "Just Simple Wears",
+  "description": "A premium handcrafted footwear and slides boutique with an interactive, real-time custom slide builder and order tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
